@@ -84,6 +84,8 @@ public class Elevator extends Mechanism {
             .named("Elevator/HoldPosition");
     }
 
+    //did not need holdPosition or moveTo since it wasn't asked for
+
     public void stop() {
         io.stop();
     }

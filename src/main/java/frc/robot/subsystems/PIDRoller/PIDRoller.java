@@ -51,7 +51,7 @@ public class PIDRoller extends Mechanism {
         return runVelocityCommand(() -> PIDRollerConstants.INTAKE_VELOCITY)
                 .named("PIDRoller/Intake");
     }
-
+// run intake is wrong name + did not need idle velocity 
     public Command runIdle() {
         return runVelocityCommand(() -> PIDRollerConstants.IDLE_VELOCITY)
                 .named("PIDRoller/Idle");

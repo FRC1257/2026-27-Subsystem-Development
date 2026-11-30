@@ -27,6 +27,7 @@ public interface RollerIO {
         Angle rollerAngle = Radians.of(0.0);
         AngularVelocity rollerVelocity = RadiansPerSecond.of(0.0);
         Current rollerCurrent = Amps.of(0.0);
+        //temperature 
     }
 
 
